@@ -62,7 +62,7 @@ export function aqiCategory(aqi: number): AqiBand {
   for (const band of AQI_BANDS) {
     if (aqi <= band.max) return band;
   }
-  return AQI_BANDS[AQI_BANDS.length - 1];
+  return AQI_BANDS[AQI_BANDS.length - 1]!;
 }
 
 export function categoryColor(category: AqiCategory): string {

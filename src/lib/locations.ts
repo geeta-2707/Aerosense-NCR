@@ -93,5 +93,5 @@ export const STATIONS: Station[] = [
 ];
 
 export function getLocation(id: string): NcrLocation {
-  return LOCATIONS.find((l) => l.id === id) ?? LOCATIONS[0];
+  return LOCATIONS.find((l) => l.id === id) ?? LOCATIONS[0]!;
 }

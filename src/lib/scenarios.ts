@@ -79,5 +79,5 @@ export const SCENARIOS: ScenarioDefinition[] = [
 ];
 
 export function getScenario(key: ScenarioKey): ScenarioDefinition {
-  return SCENARIOS.find((s) => s.key === key) ?? SCENARIOS[0];
+  return SCENARIOS.find((s) => s.key === key) ?? SCENARIOS[0]!;
 }
